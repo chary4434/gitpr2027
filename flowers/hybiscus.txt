@@ -1,2 +1,3 @@
 
-several plant sin mu house
+several plant sin mu house\\
+add my new line for test stash command
